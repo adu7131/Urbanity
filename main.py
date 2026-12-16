@@ -1,2 +1,3 @@
 from ultralytics import YOLO
-model=YOLO()
+print("Loading model...")
+model=YOLO("yolov8n.pt")
